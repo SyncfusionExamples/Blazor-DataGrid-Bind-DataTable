@@ -4,7 +4,7 @@
 
 This sample demonstrates how to bind a `System.Data.DataTable` directly to a Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid). Instead of using a strongly typed collection, the example creates and populates a `DataTable` and assigns it as the Grid's data source so that the Grid can automatically generate and display rows from tabular data. This approach is useful when data is obtained from legacy components, database APIs, reporting systems, or other sources that expose results as `DataTable` objects rather than typed business models.
 
-## Key Features
+## Features
 
 - Uses the Syncfusion Blazor DataGrid (`SfGrid`) component to render tabular data.
 - Demonstrates binding a `System.Data.DataTable` instance directly to the Grid data source.
@@ -15,38 +15,39 @@ This sample demonstrates how to bind a `System.Data.DataTable` directly to a Syn
 
 ## Prerequisites
 
-* Visual Studio 2022 or Visual Studio Code
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Checkout this repository to a local folder.
-2. Open the solution available in the `DataTableS` project folder using Visual Studio 2022.
-3. Restore NuGet packages by building the project.
-4. Run the application.
-5. Navigate to the page containing the Syncfusion Blazor DataGrid sample.
-6. Observe the Grid rendering records retrieved from the configured `System.Data.DataTable` data source.
+* Checkout this project to a location in your disk.
+* Open the project (`DataTableSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `DataTableSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-## Project Structure
+Open the URL displayed in the terminal after the application starts.
 
-- `DataTableS/` — contains the Blazor sample project demonstrating DataTable-to-Grid binding.
-- `DataTableS/Pages/` — contains the Razor page that hosts the Syncfusion Blazor DataGrid implementation and binds the `DataTable` instance.
-- `DataTableS/Data/` — contains supporting data-generation logic used to create and populate the `DataTable` data source.
-- `DataTableS/Program.cs` — configures the Blazor application and registers required services used by the sample.
-
-## Support and Feedback
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
